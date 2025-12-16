@@ -1,6 +1,6 @@
 # Taxonomy Consistency Checker - User Guide
 
-A Google Sheets sidebar tool that helps maintain clean, consistent taxonomy data across your category sheets.
+A Google Sheets sidebar tool that helps maintain clean, consistent taxonomy data across the category sheets.
 
 ---
 
@@ -68,7 +68,7 @@ Scans individual category sheets for internal inconsistencies:
 
 ```
 ┌──────────────────────────────────────────────────────────┐
-│                    CATEGORY CHECK                         │
+│                    CATEGORY CHECK                        │
 │                                                          │
 │    ┌─────────────┐                                       │
 │    │   Tops      │  ← Scans this sheet alone             │
@@ -475,4 +475,4 @@ If you encounter issues or have questions:
 
 ---
 
-*Last updated: December 2024*
+*Last updated: December 2025 - 16th*
